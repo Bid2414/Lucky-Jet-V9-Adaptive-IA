@@ -1,0 +1,62 @@
+LUCKY JET V9 ADAPTIVE IA — FADEHOST BUILD02
+Build date: 2026-12-11
+
+SOURCE PROVENANCE
+-----------------
+Engine source: main_BUILD06_ULTRA_CALIBRATION_PATCHED(2).py
+SHA256: 89c480567c7bab9bcdc14b77a0242d32fa27d53cf7839c67c43280b8ca550f3b
+
+App-storage patch source:
+Lucky_Jet_V9_BUILD06_APP_STORAGE_PATCH_FINAL(1).zip
+SHA256: a2f1ff6fa17282c74a5059118ea8c3868144c409496f42789f7bb74030a752a6
+
+Integrated candidate source:
+Lucky_Jet_V9_BUILD06_INTEGRATED_CANDIDATE.zip
+SHA256: af06b01dd415382c396d141de61cd30af4dd08edd00f43407f316d58da7d69f5
+
+BUILD COMPOSITION
+-----------------
+- Latest supplied Build06 Ultra-calibration engine retained as the base.
+- Compatible V9 event registry and chronological backtest module included.
+- Replit App Storage replaced by local, SHA256-verified FadeHost /data snapshots.
+- New isolated data namespace; no old Replit, V8, Build05, Build06 memory or
+  generic/shared DATABASE_URL is imported.
+- Ultra prediction is not gated by a 60-feedback calibration requirement.
+- Assurance and reliability are independently estimated; no artificial order
+  or minimum separation is forced.
+- GameData365 primary / Parse.bot fallback, quota-aware background collector,
+  stable round IDs, provider timestamps and explicit gap records.
+- OCR, photo upload and manual round entry removed. Actual maximum multiplier
+  entry remains only in post-prediction feedback.
+- Owner-only permanent access and expiring grants for all other Telegram IDs.
+- Added descriptive 10x+/20x+/30x+ frequency, interval and timestamped hourly
+  analysis; favorable-hour labels require minimum sample and multi-day evidence.
+
+VALIDATION PERFORMED
+--------------------
+- Python compile check: main.py, v9_registry.py, v9_backtest.py,
+  v9_app_storage.py and wsgi.py — passed.
+- start_v9.sh shell syntax check — passed.
+- Mini App JavaScript syntax check with Node — passed.
+- pytest — 44 passed (including 5 BUILD02 static-interface checks).
+- ZIP integrity is checked separately at packaging time.
+
+NOT VERIFIED IN THIS WORKSPACE
+------------------------------
+- Runtime import against FadeHost's installed dependency environment.
+- Live Telegram webhook registration (requires BOT_TOKEN and public WEBHOOK_URL_BASE).
+- Live GameData365 / Parse.bot calls and actual account quota/history window.
+- Real FadeHost deployment, memory use, uptime and production backup restore.
+
+No tokens, API keys or database credentials are included.
+
+
+BUILD02 CHANGES
+---------------
+- Extracted the Telegram Mini App into static/index.html.
+- Both / and /miniapp serve the standalone HTML file.
+- Applied the approved midnight navy / electric cyan / Ultra purple theme.
+- Kept the existing Mini App API paths, screens, modes and feedback actions.
+- Added Gunicorn to lean requirements because start_v9.sh launches it.
+- Updated installation guide and added static UI checks.
+- Added Gunicorn to the base requirements so the configured launcher can run.
